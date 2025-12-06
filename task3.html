@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="task3.css">
+</head>
+<body>
+    <h1>Muhammad Ubaid Khan</h1>
+    <h2>2500080211</h2>
+    <header>Number converter</header>
+    <br>
+    <form>
+        <label for="inputNumber">Enter Number:
+            <br>
+            <input type="number" id="inputNumber" placeholder="Enter Number" >
+        </label>
+        <br>
+        <br>
+        <select name="converter" id="formatSelect">
+            <option value="binary">Binary</option>
+            <option value="octal">Octal</option>
+            <option value="hexadecimal">Hexadecimal</option>    
+            <option value="decimal">Decimal</option>
+        </select>
+    </form>
+    <br>
+    <br>
+    <button onclick="ConvertNumber()">Convert</button>
+    <h3 id="result"></h3>
+    <script src="task3.js"></script>
+    <footer>Muhammad</footer>
+    
+</body>
+</html>
